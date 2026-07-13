@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Cyber security operations center placeholder">
+  <rect width="1600" height="1000" fill="#061426"/>
+  <g fill="#081f38" stroke="#00b8ff" stroke-opacity=".45">
+    <rect x="170" y="160" width="360" height="240" rx="18"/><rect x="620" y="120" width="360" height="300" rx="18"/><rect x="1070" y="160" width="360" height="240" rx="18"/>
+    <rect x="360" y="520" width="880" height="170" rx="18"/>
+  </g>
+  <g stroke="#12b76a" stroke-width="6" fill="none"><path d="M740 280l50 52 105-122"/><path d="M535 610h530"/></g>
+  <text x="90" y="890" fill="#fff" font-family="Inter, Arial" font-size="54" font-weight="800">Security Operations Center</text>
+</svg>

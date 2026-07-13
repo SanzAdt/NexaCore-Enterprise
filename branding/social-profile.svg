@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="NexaCore social profile image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1080" y2="1080"><stop stop-color="#061426"/><stop offset="1" stop-color="#0B2C55"/></linearGradient>
+    <linearGradient id="g" x1="290" y1="300" x2="790" y2="780"><stop stop-color="#0066FF"/><stop offset="1" stop-color="#00B8FF"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1080" rx="240" fill="url(#bg)"/>
+  <path d="M330 760V320l420 440V320" fill="none" stroke="url(#g)" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="320" r="48" fill="#00B8FF"/>
+  <circle cx="750" cy="760" r="48" fill="#00B8FF"/>
+  <circle cx="540" cy="540" r="58" fill="#FFFFFF"/>
+</svg>

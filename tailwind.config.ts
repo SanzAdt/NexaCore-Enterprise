@@ -1,0 +1,2 @@
+import type { Config } from "tailwindcss";
+export default { content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"], theme: { extend: { colors: { navy: "#061426", tech: "#0066FF", cyan: "#00B8FF", security: "#12B76A" }, fontFamily: { sans: ["var(--font-inter)", "sans-serif"], display: ["var(--font-manrope)", "sans-serif"] }, boxShadow: { glow: "0 20px 70px rgba(0,102,255,.22)" } } }, plugins: [] } satisfies Config;

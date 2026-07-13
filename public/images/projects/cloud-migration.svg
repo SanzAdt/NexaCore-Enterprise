@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Cloud migration dashboard placeholder">
+  <rect width="1600" height="1000" fill="#061426"/>
+  <rect x="130" y="130" width="1340" height="680" rx="28" fill="#0a2039" stroke="#00b8ff" stroke-opacity=".35"/>
+  <g fill="#122f50"><rect x="220" y="240" width="300" height="420" rx="18"/><rect x="650" y="240" width="300" height="420" rx="18"/><rect x="1080" y="240" width="300" height="420" rx="18"/></g>
+  <g stroke="#00b8ff" stroke-width="5" stroke-linecap="round"><path d="M520 450h130M950 450h130"/><path d="M760 370h80M760 450h130M760 530h60"/></g>
+  <text x="90" y="910" fill="#fff" font-family="Inter, Arial" font-size="54" font-weight="800">Cloud Migration Dashboard</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="NexaCore symbol">
+  <defs><linearGradient id="g" x1="40" y1="32" x2="216" y2="224"><stop stop-color="#0066FF"/><stop offset="1" stop-color="#00B8FF"/></linearGradient></defs>
+  <rect width="256" height="256" rx="64" fill="#061426"/>
+  <path d="M72 188V68l112 120V68" fill="none" stroke="url(#g)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="72" cy="68" r="14" fill="#00B8FF"/>
+  <circle cx="184" cy="188" r="14" fill="#00B8FF"/>
+  <circle cx="128" cy="128" r="17" fill="#FFFFFF"/>
+</svg>

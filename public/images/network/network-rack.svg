@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Network infrastructure placeholder">
+  <rect width="1600" height="1000" fill="#061426"/>
+  <g transform="translate(220 170)" fill="#0a223d" stroke="#00b8ff" stroke-opacity=".45">
+    <rect width="1160" height="140" rx="16"/><rect y="190" width="1160" height="140" rx="16"/><rect y="380" width="1160" height="140" rx="16"/>
+  </g>
+  <g stroke="#12b76a" stroke-width="5" stroke-linecap="round">
+    <path d="M320 240h180M320 430h280M320 620h220M1040 240h240M960 430h320M1100 620h180"/>
+  </g>
+  <g fill="#00b8ff"><circle cx="620" cy="240" r="10"/><circle cx="700" cy="430" r="10"/><circle cx="650" cy="620" r="10"/><circle cx="880" cy="430" r="10"/></g>
+  <text x="90" y="890" fill="#fff" font-family="Inter, Arial" font-size="54" font-weight="800">Network Operations Infrastructure</text>
+</svg>

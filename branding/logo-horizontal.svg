@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-label="NexaCore horizontal logo">
+  <defs><linearGradient id="g" x1="18" y1="24" x2="132" y2="136"><stop stop-color="#0066FF"/><stop offset="1" stop-color="#00B8FF"/></linearGradient></defs>
+  <rect x="16" y="16" width="128" height="128" rx="32" fill="#061426"/>
+  <path d="M44 112V48l72 64V48" fill="none" stroke="url(#g)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="48" r="7" fill="#00B8FF"/><circle cx="116" cy="112" r="7" fill="#00B8FF"/><circle cx="80" cy="80" r="9" fill="#FFFFFF"/>
+  <text x="176" y="81" fill="#061426" font-family="Manrope, Inter, Arial, sans-serif" font-size="58" font-weight="800">NexaCore</text>
+  <text x="180" y="116" fill="#667085" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3.4">ENTERPRISE DIGITAL INFRASTRUCTURE PARTNER</text>
+</svg>

@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#101828; --muted:#667085; } * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { color:var(--ink); background:#f7f9fc; overflow-x:hidden; } ::selection { background:#0066ff; color:white; }
+.grid-bg { background-image: linear-gradient(rgba(139,162,195,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(139,162,195,.12) 1px,transparent 1px); background-size:46px 46px; }
+.eyebrow { @apply text-[11px] font-bold uppercase tracking-[.22em] text-tech; }.section-title { @apply mt-4 font-display text-3xl font-extrabold tracking-tight text-navy sm:text-4xl lg:text-5xl; }.section-copy { @apply mt-5 max-w-2xl text-base leading-7 text-slate-500; }.panel { @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm; }
+.flow-line { background:linear-gradient(180deg,#00b8ff,#0066ff,#12b76a); background-size:100% 200%; animation:flow 2.4s linear infinite; } @keyframes flow { to { background-position:0 200%; } } .floaty { animation:float 5s ease-in-out infinite; } @keyframes float { 50% { transform:translateY(-10px); } }
+.network-pulse { animation:pulse-core 1.8s ease-out infinite; } @keyframes pulse-core { 0% { opacity:.9; transform:translate(-50%,-50%) scale(.7); } 100% { opacity:0; transform:translate(-50%,-50%) scale(1.65); } }
+.data-flow-overlay { background-image:linear-gradient(90deg,transparent,rgba(0,184,255,.55),transparent),linear-gradient(135deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%); background-size:280px 2px,360px 2px; background-position:-280px 48%, -360px 64%; background-repeat:no-repeat; animation:data-flow 3.8s linear infinite; } @keyframes data-flow { to { background-position:120% 48%, 120% 64%; } }

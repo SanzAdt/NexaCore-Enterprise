@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Cloud platform placeholder">
+  <rect width="1600" height="1000" fill="#071426"/>
+  <g stroke="#12375f" stroke-width="2"><path d="M0 190h1600M0 370h1600M0 550h1600M0 730h1600M180 0v1000M390 0v1000M600 0v1000M810 0v1000M1020 0v1000M1230 0v1000M1440 0v1000"/></g>
+  <g fill="#0f2745" stroke="#00b8ff" stroke-opacity=".55" stroke-width="3">
+    <circle cx="800" cy="450" r="150"/><circle cx="500" cy="520" r="90"/><circle cx="1110" cy="520" r="90"/><circle cx="800" cy="720" r="90"/>
+  </g>
+  <g stroke="#00b8ff" stroke-width="4" stroke-opacity=".55"><path d="M590 500 680 470M920 470 1020 505M800 600v60"/></g>
+  <text x="90" y="890" fill="#fff" font-family="Inter, Arial" font-size="54" font-weight="800">Enterprise Cloud Platform</text>
+</svg>

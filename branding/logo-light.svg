@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="92" viewBox="0 0 360 92" role="img" aria-label="NexaCore light logo">
+  <defs>
+    <linearGradient id="mark" x1="10" y1="14" x2="76" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0066FF"/>
+      <stop offset="1" stop-color="#00B8FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="76" height="76" rx="20" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".2"/>
+  <path d="M24 62V30l44 32V30" fill="none" stroke="url(#mark)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="30" r="4.5" fill="#00B8FF"/>
+  <circle cx="68" cy="62" r="4.5" fill="#00B8FF"/>
+  <circle cx="46" cy="46" r="5.5" fill="#FFFFFF"/>
+  <text x="104" y="47" fill="#FFFFFF" font-family="Manrope, Inter, Arial, sans-serif" font-size="33" font-weight="800">NexaCore</text>
+  <text x="106" y="69" fill="#B9E8FF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">DIGITAL INFRASTRUCTURE</text>
+</svg>

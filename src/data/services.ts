@@ -1,0 +1,9 @@
+import { Cloud, Code2, Network, ServerCog, ShieldCheck, Headphones } from "lucide-react";
+export const services = [
+ { title:"Corporate Website Development", description:"Website perusahaan modern dengan performa tinggi, SEO optimal, dan desain yang memperkuat kredibilitas bisnis.", features:["Corporate Website","Web Application","CMS","API Integration","SEO"], icon: Code2, image:"/images/development/enterprise-web-development.png" },
+ { title:"Cloud Hosting & Infrastructure", description:"Infrastruktur cloud yang scalable dan reliable untuk aplikasi dan operasi bisnis kritis.", features:["Cloud VPS","Dedicated Server","Backup","Disaster Recovery","High Availability"], icon: Cloud, image:"/images/cloud/cloud-operations-center.png" },
+ { title:"Network Infrastructure", description:"Konektivitas enterprise yang aman, terukur, dan siap mendukung operasi di setiap lokasi.", features:["LAN / WAN","Firewall","VPN","Fiber Optic","Network Monitoring"], icon: Network, image:"/images/network/network-engineer-server-room.png" },
+ { title:"Server Management", description:"Operasional server proaktif untuk memastikan performa, keamanan, dan kontinuitas layanan.", features:["Linux & Windows","Database Tuning","Security Patch","Backup Recovery"], icon: ServerCog, image:"/images/hero/enterprise-data-center.png" },
+ { title:"Cyber Security", description:"Pertahanan berlapis yang membantu mengidentifikasi, mengurangi, dan merespons risiko digital.", features:["Monitoring","Firewall","Vulnerability Assessment","Data Protection"], icon: ShieldCheck, image:"/images/security/security-operations-center.png" },
+ { title:"Managed IT Services", description:"Tim teknologi yang responsif untuk mengelola, memantau, dan meningkatkan lingkungan TI Anda.", features:["Helpdesk","SLA Support","Maintenance","IT Consulting"], icon: Headphones, image:"/images/career/technology-professionals.png" }
+];
